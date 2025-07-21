@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience | Mahima Ghosh">
+    <title>Experience | Mahima Ghosh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Mahima Ghosh</h1>
+            <button class="nav-toggle" aria-label="toggle navigation">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="section-inner">
+            <h2>Experience</h2>
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <h3>Research Software Engineer – AI for Health Policy</h3>
+                    <h4>Imperial College London | CHEPI | 2024–Present</h4>
+                    <p>Building microsimulation and computational models for healthcare policy and cost‑effectiveness analyses.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <h3>AI & Software Research Contributor</h3>
+                    <h4>Research Collaboration, Taiwan | 2023</h4>
+                    <p>Developed advanced ML signal processing modules; contributed to technology transfer.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <h3>MSc Human & Biological Robotics</h3>
+                    <h4>Imperial College London | 2022–2023</h4>
+                    <p>Research in machine learning for intelligent systems, neuro‑robotic interfaces, and cross‑disciplinary AI.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <h3>B.Tech Computer Science & Technology</h3>
+                    <h4>Presidency University, Bangalore | 2015–2019</h4>
+                    <p>Software engineering foundation; early interest in health data and embedded systems.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>&copy; 2025 Mahima Ghosh.</footer>
+
+    <script>
+  document.addEventListener('DOMContentLoaded',function(){
+    const btn=document.querySelector('.nav-toggle');
+    const links=document.querySelector('.nav-links');
+    if(btn){btn.addEventListener('click',()=>links.classList.toggle('show'));}
+    const path=window.location.pathname.split('/').pop()||'index.html';
+    document.querySelectorAll('.nav-links a').forEach(a=>{
+      if(a.getAttribute('href')===path){a.classList.add('active');}
+    });
+  });
+    </script>
+</body>
+</html>

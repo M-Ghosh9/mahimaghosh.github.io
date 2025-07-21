@@ -1,53 +1,92 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Mahima Ghosh - Research Software Engineer | AI | HealthTech">
-    <title>Mahima Ghosh</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Mahima Ghosh - Pushing the boundaries of AI-driven solutions for personalized healthcare and diagnostics" >
+    <title>Mahima Ghosh | About</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Mahima Ghosh</h1>
-            <p> Research Software Engineer | AI | HealthTech</p>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Mahima Ghosh</h1>
+            <button class="nav-toggle" aria-label="toggle navigation">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <div class="hero-inner">
+            <img src="profile.jpg" alt="Mahima Ghosh" class="hero-photo">
+            <div class="hero-text">
+                <h1>Mahima Ghosh</h1>
+                <p>Research Software Engineer · AI · HealthTech · Computational Neuroscience</p>
+                <div class="hero-btns">
+                    <a href="projects.html">View Projects</a>
+                    <a href="resume.pdf" target="_blank">Download CV</a>
+                </div>
+            </div>
         </div>
     </header>
 
-    <section id="about">
-        <div class="container">
+    <!-- About Section -->
+    <main class="section">
+        <div class="section-inner">
             <h2>About Me</h2>
+            <p> I’m Mahima Ghosh, a Research Software Engineer working at the intersection of AI, health policy modelling, and computational biosignals. 
+            I currently work at Imperial College London, where I design software and models that help decision‑makers understand how health policy changes play out in real populations.</p>
             <p>
-                Hi, I�m Mahima, a Research Software Engineer at Imperial College London where I develop microsimulation models that models healthcare policies and disease interventions. 
-                I've a passion for AI, healthcare technology, and intelligent systems.
-                I specialize in ML, Cloud, and cross-disciplinary AI applications.
+                I began with a B.Tech in Computer Science & Technology from Presidency University, Bangalore, where I focused on software engineering, signal processing, and embedded systems. I worked as a Research Engineer at NCUE in Taiwan which pushed my work closer to healthcare: 
+                I developed an <strong><a href="https://github.com/NCUE-EE-AIAL/Embedded-Wavelet-Neural-Network-for-ECG-Analysis" target="_blank">Embedded Wavelet-NN</a></strong> for Real-time ECG Analysis on resource‑constrained hardware using Arduino Nano 33 BLE Sense (IoT), 
+                exploring on‑body detection of cardiac events and low‑latency signal classification. 
+                That project anchored my long‑term interest in translating algorithms into tools that matter clinically.
+            </p>
+            <p>
+                To deepen the biological and human side of intelligent systems, I completed an MSc in Human & Biological Robotics at Imperial College London, concentrating on computational neuroscience, ML for biosignals, and scalable data workflows.
+                Subsequently I presented my master's thesis on <strong><a href="https://github.com/M-Ghosh9/Image-based-Transfer-Learning-Spike-Classifier-ITSC" target="_blank">Image based Spike Sorting</a></strong> which combines image processing techniques to traditional signal sorting methods in neuroscience.
+                Alongside showing a comparative study between <strong><a href="https://github.com/M-Ghosh9/Spike-based-Classifier-SC-" target="_blank"> Spike Sorting</a></strong> that is Signal based, Image based and Pretrained-Image based Methodologies.
+                You can read my <strong><a href="https://github.com/M-Ghosh9/Image-based-Transfer-Learning-Spike-Classifier-ITSC/blob/main/MSc%20Thesis.pdf" target="_blank"> Thesis</a></strong> here.
+            </p>
+            <p>
+                At Imperial’s Centre for Health Economics & Policy Innovation (CHEPI), I now build large‑scale, policy‑facing health simulation tools. 
+                I lead development of <strong><a href="https://github.com/imperialCHEPI/healthgps" target="_blank">HealthGPS</a></strong>, 
+                a microsimulation platform that represents country‑specific populations and evaluates the long‑term health and economic impact of public‑health and regulatory interventions.
+            </p>
+            <p>
+                In parallel, I’m building PulsePredict, a predictive analytics platform that fuses behavioral and physiological signals to forecast neurocognitive and energy state fluctuations and link them to downstream health and productivity outcomes.
+            </p>
+            <p>
+                I care about building intelligent systems that improve real human outcomes — especially in healthcare, policy, and global access.
             </p>
         </div>
-    </section>
-
-    <section id="projects">
-        <div class="container">
-            <h2>Projects</h2>
-            <ul>
-                <li><strong>PulsePredict:</strong> Predictive AI system for neurocognitive and health states.</li>
-                <li><strong>Robotics Research:</strong> Human and Biological Robotics projects from Imperial.</li>
-            </ul>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <h2>Contact</h2>
-            <p>Email Work: <a href="mailto:mahima.ghosh23@imperial.ac.uk">mahima.ghosh23@imperial.ac.uk</a></p>
-            <p>Email: <a href="mailto:mahimaghoshofficial@gmail.com">mahimaghoshofficial@gmail.com</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/mahimaghosh/" target="_blank">linkedin.com/in/mahimaghosh</a></p>
-        </div>
-    </section>
+    </main>
 
     <footer>
-        <p>&copy; 2025 Mahima Ghosh</p>
+        &copy; 2025 Mahima Ghosh. All rights reserved.
     </footer>
+
+    <script>
+  // same nav script as above
+  document.addEventListener('DOMContentLoaded',function(){
+    const btn=document.querySelector('.nav-toggle');
+    const links=document.querySelector('.nav-links');
+    if(btn){btn.addEventListener('click',()=>links.classList.toggle('show'));}
+    const path=window.location.pathname.split('/').pop()||'index.html';
+    document.querySelectorAll('.nav-links a').forEach(a=>{
+      if(a.getAttribute('href')===path){a.classList.add('active');}
+    });
+  });
+    </script>
 </body>
 </html>
