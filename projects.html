@@ -27,32 +27,36 @@
     <section class="section">
         <div class="section-inner">
             <h2>Projects</h2>
-            <p>A selection of current and past work. Contact me for collaboration.</p>
+            <p>A selection of real projects I’ve developed or contributed to. Click the titles to explore the repositories or documentation.</p>
 
             <div class="projects-grid">
 
                 <div class="project-card">
-                    <h3>PulsePredict</h3>
-                    <p>Forecasts neurocognitive and energy state fluctuations using behavioral + physiological signals, with economic impact modelling.</p>
-                    <a href="#">Project Doc (coming soon)</a>
+                    <h3>
+                        <a href="https://github.com/M-Ghosh9/PulsePredict" target="_blank">PulsePredict</a>
+                    </h3>
+                    <p>AI-driven platform that forecasts neurocognitive and energy state fluctuations using behavioral and physiological data, with integrated economic impact modeling.</p>
                 </div>
 
                 <div class="project-card">
-                    <h3>Healthcare Microsimulation</h3>
-                    <p>Policy models estimating disease burden, intervention cost‑effectiveness, and population outcomes at Imperial College London.</p>
-                    <a href="#">Summary (coming soon)</a>
+                    <h3>
+                        <a href="https://github.com/imperialCHEPI/healthgps" target="_blank">HealthGPS</a>
+                    </h3>
+                    <p>High-performance microsimulation model evaluating country-specific population health, disease burden, and the long-term economic impact of healthcare policies.</p>
                 </div>
 
                 <div class="project-card">
-                    <h3>Human & Biological Robotics</h3>
-                    <p>Machine learning for biomechanical and neural interaction systems; MSc research work in adaptive robotics.</p>
-                    <a href="#">MSc Highlights (coming soon)</a>
+                    <h3>
+                        <a href="https://github.com/M-Ghosh9/Image-based-Transfer-Learning-Spike-Classifier-ITSC" target="_blank">Neuronal Spike Classifier</a>
+                    </h3>
+                    <p>Deep learning-based multi-class neuronal spike classification system using transfer learning and image-based feature extraction methods.</p>
                 </div>
 
                 <div class="project-card">
-                    <h3>Cloud Health Data Pipelines</h3>
-                    <p>End‑to‑end cloud ingestion and analytics workflows for large health datasets (Python, SQL, distributed compute).</p>
-                    <a href="#">Tech notes (coming soon)</a>
+                    <h3>
+                        <a href="https://github.com/M-Ghosh9/Embedded-Wavelet--Neural-Network-for-ECG-Analysis" target="_blank">ECG Analysis with WNN</a>
+                    </h3>
+                    <p>Real-time ECG signal analysis using an Embedded Wavelet Neural Network architecture, achieving 93% accuracy for anomaly detection.</p>
                 </div>
 
             </div>
@@ -62,15 +66,15 @@
     <footer>&copy; 2025 Mahima Ghosh.</footer>
 
     <script>
-  document.addEventListener('DOMContentLoaded',function(){
-    const btn=document.querySelector('.nav-toggle');
-    const links=document.querySelector('.nav-links');
-    if(btn){btn.addEventListener('click',()=>links.classList.toggle('show'));}
-    const path=window.location.pathname.split('/').pop()||'index.html';
-    document.querySelectorAll('.nav-links a').forEach(a=>{
-      if(a.getAttribute('href')===path){a.classList.add('active');}
+    document.addEventListener('DOMContentLoaded',function(){
+        const btn=document.querySelector('.nav-toggle');
+        const links=document.querySelector('.nav-links');
+        if(btn){btn.addEventListener('click',()=>links.classList.toggle('show'));}
+        const path=window.location.pathname.split('/').pop()||'index.html';
+        document.querySelectorAll('.nav-links a').forEach(a=>{
+            if(a.getAttribute('href')===path){a.classList.add('active');}
+        });
     });
-  });
     </script>
 </body>
 </html>
