@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Research | Mahima Ghosh">
+    <title>Research | Mahima Ghosh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Mahima Ghosh</h1>
+            <button class="nav-toggle" aria-label="toggle navigation">&#9776;</button>
+            <ul class="nav-links">
+                <li><a href="index.html">About</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section">
+        <div class="section-inner">
+            <h2>Research</h2>
+            <p>I work on probabilistic modelling, stochastic processes and scalable computational systems for dynamic health policy and population modelling — from physiological signal inference to national‑scale population health simulations.</p>
+
+            <h3>Papers in Progress</h3>
+            <ul>
+                <li>Health and Economic Benefits of Taxing Unhealthy Consumption: Results from a microsimulation study of raising taxes on alcohol, tobacco, and foods high in saturated fat, sugar and sodium in India (Asian Development Bank)</li>
+                <li>FINCH: Fiscal Incentives for Health Improvement – Modelling the impact of consumption taxes on diet‑related disease (NIHR)</li>
+                <li>JACARDI: Modelling cardiovascular and diabetes intervention pathways using stochastic microsimulations (EU)</li>
+                <li>Health-GPS: A Micro‑simulation Framework for Modelling Long‑Term Health and Policy Outcomes</li>
+            </ul>
+
+            <h3>Workshops</h3>
+            <ul>
+                <li>Co‑organiser, “From Models to Implementation: Demonstrating Simulation Tools in Practice”, ESM 2026, Metz, France (October 2026), on research software, simulation tools and computational modelling.</li>
+            </ul>
+
+            <h3>Technical Skills</h3>
+            <ul>
+                <li><strong>Programming &amp; scientific computing:</strong> C, C++, Python, MATLAB, Embedded C, SQL</li>
+                <li><strong>Modelling &amp; quantitative methods:</strong> stochastic simulation, probabilistic modelling, statistical modelling, Bayesian inference</li>
+                <li><strong>Machine learning &amp; data analysis:</strong> deep learning (PyTorch, TensorFlow), signal processing, feature engineering, longitudinal data analysis, big data analytics</li>
+                <li><strong>High‑performance computing:</strong> HPC clusters, parallel computing, Linux, Bash, CI builds</li>
+                <li><strong>Health &amp; biomedical data:</strong> public health modelling, epidemiological analysis, biomedical signal processing, in silico simulation</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>&copy; 2026 Mahima Ghosh.</footer>
+
+    <script>
+  document.addEventListener('DOMContentLoaded',function(){
+    const btn=document.querySelector('.nav-toggle');
+    const links=document.querySelector('.nav-links');
+    if(btn){btn.addEventListener('click',()=>links.classList.toggle('show'));}
+    const path=window.location.pathname.split('/').pop()||'index.html';
+    document.querySelectorAll('.nav-links a').forEach(a=>{
+      if(a.getAttribute('href')===path){a.classList.add('active');}
+    });
+  });
+    </script>
+</body>
+</html>
